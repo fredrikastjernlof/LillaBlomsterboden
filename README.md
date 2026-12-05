@@ -32,7 +32,7 @@ Webbplatsen kommer att användas som grund för att utveckla ett eget WordPress-
 
 ## 🌐 Publicerad webbplats
 
-[Länk till webbplatsen](LÄGG-IN-URL-HÄR)
+[Länk till webbplatsen](https://lillablomsterboden.netlify.app/)
 
 ## 🤖 AI-användning
 
