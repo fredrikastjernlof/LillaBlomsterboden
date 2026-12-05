@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="sv">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="assets/images/favicon.png">
+    <link href="https://fonts.googleapis.com/css2?family=Ingrid+Darling&family=Inria+Serif&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/styles.css">
+    <title>Tillgänglighetsredogörelse | Lilla Blomsterboden</title>
+</head>
+
+<body>
+    <header>
+        <div class="header-content">
+            <div class="brand">
+                <img src="assets/images/logo.svg" alt="" class="brand-logo">
+
+                <div class="brand-name">
+                    <span class="brand-small">Lilla</span>
+                    <span class="brand-large">Blomsterboden</span>
+                    <p class="brand-slogan">– Blomsterglädje i Malmköping, hjärtat av Sörmland.</p>
+                </div>
+            </div>
+            <input type="checkbox" id="menu-toggle" class="menu-toggle">
+
+            <label for="menu-toggle" class="menu-button">
+                <span></span>
+                <span></span>
+                <span></span>
+                <span class="visually-hidden">Öppna eller stäng menyn</span>
+            </label>
+
+            <nav class="main-nav" aria-label="Huvudmeny">
+                <ul>
+                    <li><a href="index.html">Hem</a></li>
+                    <li><a href="flowers.html">Våra blommor</a></li>
+                    <li><a href="news.html">Blomsternytt</a></li>
+                    <li><a href="about.html">Om oss</a></li>
+                    <li><a href="contact.html">Kontakt</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="info-page accessibility-page">
+        <section class="info-panel">
+            <h1>Tillgänglighets&shy;redogörelse</h1>
+
+            <div class="info-box">
+                <h2>Om webbplatsen</h2>
+                <p>
+                    Lilla Blomsterboden är en fiktiv blomsterbutik.
+                    Webbplatsen har skapats som en del av ett
+                    utbildningsprojekt inom webbutveckling.
+                </p>
+            </div>
+
+            <div class="info-box">
+                <h2>Tillgänglighet på webbplatsen</h2>
+                <p>
+                    Lilla Blomsterboden är en fiktiv blomsterbutik som
+                    skapats inom ramen för ett utbildningsprojekt.
+                    Webbplatsen utvecklas med målsättningen att följa
+                    riktlinjerna för tillgängligt webbinnehåll (WCAG)
+                    och vara användbar för så många som möjligt,
+                    oavsett förutsättningar eller hjälpmedel.
+                </p>
+            </div>
+
+            <div class="info-box">
+                <h2>Tillgänglighetsarbete</h2>
+                <p>
+                    Tillgänglighet är en del av arbetet med webbplatsens
+                    utformning och utveckling. Hänsyn tas till bland annat
+                    semantisk HTML, tydlig struktur, tangentbordsnavigering,
+                    alternativa bildtexter och responsiv design.
+                </p>
+            </div>
+
+            <div class="info-box">
+                <h2>Rapportera tillgänglighetsproblem</h2>
+                <p>
+                    Har du upptäckt ett tillgänglighetsproblem
+                    på webbplatsen? Beskriv gärna problemet
+                    i formuläret nedan.
+                </p>
+
+                <form class="accessibility-form" novalidate>
+                    <div class="form-group">
+                        <label for="accessibility-name">Namn</label>
+                        <input type="text" id="accessibility-name" name="name" autocomplete="name">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="accessibility-email">E-postadress</label>
+                        <input type="email" id="accessibility-email" name="email" autocomplete="email">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="accessibility-message">
+                            Beskriv tillgänglighetsproblemet
+                        </label>
+                        <textarea id="accessibility-message" name="message" rows="6"></textarea>
+                    </div>
+
+                    <button type="submit">Skicka</button>
+                </form>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <nav class="footer-nav" aria-label="Sidfotsmeny">
+            <ul>
+                <li><a href="privacy-policy.html">Integritetspolicy</a></li>
+                <li><a href="accessibility.html">Tillgänglighetsredogörelse</a></li>
+                <li><a href="ai.html">AI-användning</a></li>
+            </ul>
+        </nav>
+        <p>&copy; Fredrika Stjernlöf 2026.</p>
+    </footer>
+
+</body>
+
+</html>
