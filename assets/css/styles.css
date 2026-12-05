@@ -561,7 +561,7 @@ footer p {
 .accessibility-form textarea {
     width: 100%;
     padding: 0.75rem;
-    border: 0.06rem solid var(--text);
+    border: 2px solid var(--text);
     border-radius: 0.5rem;
     background-color: #fff;
     color: var(--text);
