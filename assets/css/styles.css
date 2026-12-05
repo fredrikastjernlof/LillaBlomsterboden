@@ -308,6 +308,13 @@ main>section>h2 {
 
 /* Nyhetskort */
 
+.home-page .news-list {
+    margin: 0 auto 1.5rem;
+    padding: 1rem;
+    background-color: var(--peach);
+    border-radius: 0 0 0.75rem 0.75rem;
+}
+
 .news-item {
     display: grid;
     grid-template-columns: 1fr 20rem;
