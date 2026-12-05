@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="assets/images/favicon.png">
+    <link href="https://fonts.googleapis.com/css2?family=Ingrid+Darling&family=Inria+Serif&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/styles.css">
+    <title>Kontakt | Lilla Blomsterboden</title>
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <div class="brand">
+                <img src="assets/images/logo.svg" alt="" class="brand-logo">
+
+                <div class="brand-name">
+                    <span class="brand-small">Lilla</span>
+                    <span class="brand-large">Blomsterboden</span>
+                    <p class="brand-slogan">– Blomsterglädje i Malmköping, hjärtat av Sörmland.</p>
+                </div>
+            </div>
+            <input type="checkbox" id="menu-toggle" class="menu-toggle">
+            <label for="menu-toggle" class="menu-button">
+                <span></span>
+                <span></span>
+                <span></span>
+                <span class="visually-hidden">Öppna eller stäng menyn</span>
+            </label>
+            <nav class="main-nav" aria-label="Huvudmeny">
+                <ul>
+                    <li><a href="index.html">Hem</a></li>
+                    <li><a href="flowers.html">Våra blommor</a></li>
+                    <li><a href="news.html">Blomsternytt</a></li>
+                    <li><a href="about.html">Om oss</a></li>
+                    <li><a href="contact.html" aria-current="page">Kontakt</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <main class="info-page contact-page">
+        <div class="info-panel">
+
+            <section class="intro-panel">
+                <h1>Kontakta oss</h1>
+                <p>Har du frågor om våra blommor, vill beställa en bukett eller bara säga hej? Hör gärna av dig!</p>
+            </section>
+
+            <section class="contact-panel">
+
+                <div class="contact-details">
+                    <h2>Välkommen till butiken</h2>
+                    <p>Du hittar oss i Malmköping, mitt i hjärtat av Sörmland.</p>
+                    <p>Vill du beställa blommor eller fråga om något särskilt? Använd formuläret så återkommer vi så snart vi kan.</p>
+                </div>
+
+                <form class="contact-form" action="#" method="post" novalidate>
+                    <h2>Skicka ett meddelande</h2>
+
+                    <label for="name">Namn</label>
+                    <input type="text" id="name" name="name" autocomplete="name" required>
+
+                    <label for="email">E-postadress</label>
+                    <input type="email" id="email" name="email" autocomplete="email" required>
+
+                    <label for="subject">Ämne</label>
+                    <input type="text" id="subject" name="subject" required>
+
+                    <label for="message">Meddelande</label>
+                    <textarea id="message" name="message" rows="6" required></textarea>
+
+                    <button type="submit">Skicka meddelande</button>
+                </form>
+
+            </section>
+
+        </div>
+    </main>
+    <footer>
+        <nav class="footer-nav" aria-label="Sidfotsmeny">
+            <ul>
+                <li><a href="privacy-policy.html">Integritetspolicy</a></li>
+                <li><a href="accessibility.html">Tillgänglighetsredogörelse</a></li>
+                <li><a href="ai.html">AI-användning</a></li>
+            </ul>
+        </nav>
+        <p>&copy; Fredrika Stjernlöf 2026.</p>
+    </footer>
+</body>
+</html>
